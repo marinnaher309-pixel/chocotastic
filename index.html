@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>3
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocotestic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Imbue:opsz,wght@8..144,400;8..144,700&family=Poppins:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+     
+<body>
+    
+    <!--navbar section start-->
+   <header>
+        <div class="logo">
+            <a href="index.html">Chocotastic</a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn" onclick="toggleMenu()">Shop <i class="fa-solid fa-chevron-down" id="arrow"></i></a>
+                <div class="dropdown-content" id="myDropdown">
+                    <a href="index.html">Home</a>
+                    <div class="dropdown-sub">
+                        <a href="javascript:void(0)" class="sub-btn" onclick="toggleSubMenu(event)">Category <i class="fa-solid fa-chevron-right" id="sub-arrow"></i></a>
+                        <div class="dropdown-sub-content" id="subDropdown">
+                            <a href="#white">White Chocolate</a>
+                            <a href="#milk">Milk Chocolate</a>
+                            <a href="#semi-dark">Semi Dark Chocolate</a>
+                            <a href="#dark">Dark Chocolate</a>
+                            <a href="#gift">Gifts Item</a>
+                        </div>
+                    </div>
+                    <a href="bestsell.html">Best Seller</a>
+                    <a href="new-chocolate.html">New Chocolate</a>
+                    <a href="special-offer.html">Special Offer</a>
+                    <a href="ternding-item.html">Trending Chocolate</a>
+                    <a href="#about">About us</a>
+                    <a href="contact.html">Contact us</a>
+                </div>
+                
+            </div>
+            <a href="#about">About</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+
+    
+        <div class="nav-right">
+            <a href="cart.html" class="btn-cart">
+                <i class="fa-solid fa-cart-shopping"></i>Cart</a>
+            <a href="signup.html" class="btn-signup">Sign up</a>
+            <a href="login.html" class="btn-login">Log in</a>
+        </div> 
+    </header>
+    <!--navbar section end-->
+
+         <!--hero section start-->
+        <section class="hero">
+            <div class="search-bar">
+                <input type="text" placeholder="Search for chocolates....">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="#E0D5C8" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Tests the Best of <br><span>Mini Chocolate</span></h1>
+                    <p>"Experience the pure bliss of handmade mini chocolate.Crafted with the finest cocoa and <br>love,our treats are designed melt in your <br> mouth and brighten your day."</p>
+                    <button class="order-btn">Order Now</button>
+                </div>
+                <div class="hero-image">
+                    <img src="images/gallery-1.png" class="active" alt="Chocolate 1">
+                        
+                </div>
+
+            </div>
+        </section>
+        <!--hero section end-->
+
+        <!--gallery section start-->
+        <section class="gallery">
+            <div class="gallery-grid">
+                <div class="img image-1"><img src="images/gallery-9.png" alt=""></div>
+                <div class="img image-2"><img src="images/gallery-11.png" alt=""></div>
+                <div class="img image-3"><img src="images/gallery-3.png" alt=""></div>
+                <div class="img image-4"><img src="images/gallery-10.png" alt=""></div>
+                <div class="img image-5"><img src="images/gallery-11.png" alt=""></div>
+                <div class="img image-6"><img src="images/gallery-5.png" alt=""></div>
+                <div class="img image-7"><img src="images/gallery-11.png" alt=""></div>
+                <div class="img image-8"><img src="images/gallery-7.png" alt=""></div>
+                <div class="img image-9"><img src="images/gallery-2.png" alt=""></div>
+                <div class="img image-10"><img src="images/gallery-11.png" alt=""></div>
+                <div class="img image-11"><img src="images/gallery-4.png" alt=""></div>
+                <div class="img image-12"><img src="images/gallery-6.png" alt=""></div>
+                <div class="img image-13"><img src="images/gallery-8.png" alt=""></div>
+            </div>
+        </section>
+         <!--gallery section end-->
+
+         <!--category section start-->
+        <section class="category-section">
+            <div class="container">
+                <h2 class="category-title">Category</h2>
+
+                <div class="category-slider">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="images/ct-1.png" alt="White Chocolate">
+
+                        </div>
+                        <div class="category-info">
+                            <h3>White</h3>
+                            <p>(Very sweet)</p>
+
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="images/ct-2.png" alt="White Chocolate">
+
+                        </div>
+                        <div class="category-info">
+                            <h3>Milk</h3>
+                            <p>(Mild sweet)</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="images/ct-3.png" alt="White Chocolate">
+
+                        </div>
+                        <div class="category-info">
+                            <h3>Semi Dark</h3>
+                            <p>(50% bitter)</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="images/ct-4.png" alt="White Chocolate">
+
+                        </div>
+                        <div class="category-info">
+                            <h3>Dark</h3>
+                            <p>(80% bitter)</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="images/ct-5.png" alt="White Chocolate">
+
+                        </div>
+                        <div class="category-info">
+                            <h3>Curated</h3>
+                            <p>Gifts</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!--Best sell section-->
+        <section class="best-sell">
+            <div class="section-header">
+                <h2 class="section-title">Best Sell Chocolate</h2>
+                <a href="bestsell.html"></a>
+
+            <div class="product-slider">
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+
+            </div>
+            </div>
+
+        </section>
+
+        <!--new item section-->
+
+        <section class="new-item">
+            <div class="section-header">
+                <h2 class="section-title">New Chocolate Item</h2>
+                <a href="newitem.html"></a>
+
+            <div class="product-slider">
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+
+            </div>
+            </div>
+
+        </section>
+
+        <!--trending item section-->
+
+        <section class="trending-item">
+            <div class="section-header">
+                <h2 class="section-title">Trending Chocolate Item</h2>
+                <a href="trenditem.html"></a>
+
+            <div class="product-slider">
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/item-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+
+            </div>
+            </div>
+
+        </section>
+
+        <!--gift item-->
+
+        <section class="gift-item">
+            <div class="section-header">
+                <h2 class="section-title">Curated Gifts</h2>
+                <a href="giftitem.html"></a>
+
+            <div class="product-slider">
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/gift-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/gift-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/gift-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/gift-1.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                                
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/gift-2.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                           
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+                    <div class="card-img">
+                    <img src="images/gift-3.png" alt="Chocolate">
+                    </div>
+                    
+                    <div class="card-body">
+                        <div class="title-row">
+                            <h3>Name.....</h3>
+                            <span class="time">40min</span>
+                        </div>
+                        <div class="rating-row">
+                            <span><i class="fa-solid fa-star"></i>4.7</span>
+                            <span>30Tk</span>
+                        </div>
+                        <div class="price-row">
+                            <h4>250Tk</h4>
+                            <a href="cart.html" class="cart-btn">
+                                <i class="fa-solid fa-cart-shopping"></i>Add to Cart
+                            </a>
+                            
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+
+            </div>
+            </div>
+
+        </section>
+
+        <!--about section-->
+
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-wrapper">
+
+                    <div class="about-text">
+                        <h2>About Chocotastic</h2>
+                        <p class="tagline">Everyone sells chocolate.<br> We sell moments.</p>
+                        <p>Sometimes when your mood suddenly drops,</p>
+                        <p>Sometimes when you want to do something special for someone,</p>
+                        <p>Sometimes when you just want to love yourself for no reason—</p>
+                        <p>Our chocolates are for those little moments.</p>
+                        <p>Here, every piece is not just sweet— <br>It’s a feeling, a vibe, a small escape.</p>
+                        <p>🎁 It’s not just a gift.</p>
+                        <p>💝 It’s a way of saying “I was thinking of you”</p>
+                        <p>👉 So we don’t sell chocolate—<br> We deliver feelings.🍫✨</p>
+                    
+                    </div>
+
+                    <div class="about-images">
+                        <img src="images/foter-1.png" alt="Chocolate Making">
+                        <img src="images/foter-2.png" alt="Chocolate Swirl">
+                        <img src="images/foter-3.png" alt="Chocolate Dripping">
+                        <img src="images/foter-4.png" alt="Chocolate Art">
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!--foter section-->
+
+        <footer class="footer-section">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Chocotastic</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ultricies nam dui mattis placerat fusce gravida diam fermentum. Sit sodales adipiscing rhoncus cras quam vel nam. </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal Pages</h4>
+                    <ul>
+                        <li><a href="#">Terms and conditions</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Mordern Slavery Statement</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Important Links</h4>
+                    <ul>
+                        <li><a href="#">Get help</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get Exclusive Deals in your Inbox</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="youremail@gmail.com">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <p class="policy-text">we won't spam,read our <a href="#">email policy</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Chocotastic Copyright 2024.All Rights Reserved</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Do not sell or share my personal information</a>
+                </div>
+            </div>
+
+
+        </footer>
+
+
+
+   <script src="script.js"></script> 
+
+</body>
+</html>
